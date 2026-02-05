@@ -4,11 +4,11 @@ public class Playlist {
     private int index = 0;
 
     Playlist(){
-        songs.add("resources/music/Coming to me K wil.wav");
-        songs.add("resources/music/Daydream wendy.wav");
-        songs.add("resources/music/Forgetting You Davinchi.wav");
-        songs.add("resources/music/Hold me Back Heize.wav");
-        songs.add("resources/music/Someday SiYeon.wav");
+        songs.add("resources/music/");
+        songs.add("resources/music/");
+        songs.add("resources/music/");
+        songs.add("resources/music/");
+        songs.add("resources/music/");
     }
 
     public String current(){
